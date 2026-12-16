@@ -1,0 +1,29 @@
+mission_node:
+  ros__parameters:
+    use_sim_time: true 
+    route_deltas: [4.9, -0.1, 6.1, 1.4, 8.2, 0.5, 6.1, -1.1, 4.9, -0.4]
+    safety_margin: 0.6
+    max_speed: 0.5
+    waypoint_tolerance: 0.20
+    smoothing: "until_stable"
+    planner: "D"
+    obstacle_stop_distance: 0.8
+
+    takeoff_altitude: 2.0
+    max_yaw_rate: 0.6
+    yaw_tolerance: 0.25
+    path_point_radius: 0.3
+
+    unknown_cell_cost: 5.0
+
+    data_timeout: 3.0
+    takeoff_timeout: 60.0
+    segment_timeout: 120.0
+    replan_timeout: 10.0
+    mission_timeout: 900.0
+    obstacle_sector_deg: 30.0
+    map_update_period: 1.0
+    planning_padding: 3.0
+
+    results_dir: "~/fpv_results"
+    run_name: "run"

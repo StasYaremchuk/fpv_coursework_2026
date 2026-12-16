@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+build/
+install/
+log/
+*.log
+eeprom.bin
+logs/
+mav.*
+terrain/
